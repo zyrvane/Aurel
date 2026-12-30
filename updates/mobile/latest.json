@@ -1,16 +1,16 @@
 {
-  "version": "3.1.1",
-  "notes": "- Обновления снова приходят после смены адреса на GitHub (afenix950 → zyrvane).\n- Всё, что появилось в 3.1.0: новый облик и шрифт Noto Sans.",
-  "pub_date": "2026-12-24T18:12:14Z",
-  "url": "https://github.com/afenix950/Aurel/releases/download/mobile-v3.1.1/Aurel-Mobile-3.1.1.apk",
-  "sha256": "e24eaeb1af5b7815d74914245da486fbed1513004b69fcbb70ff2d1b3df90626",
+  "version": "3.2.0",
+  "notes": "- Папки деревом: вложенные папки открываются внутри. Песня из папки — играет только эта папка; «Слушать» в папке — она вместе с вложенными; «Слушать» во всех папках — вся музыка.\n- Программа запоминает не только раздел, но и открытую страницу — папку, альбом или артиста — и после перезапуска открывается там же.\n- Новый значок Яндекс Музыки — наушники, без жёлтого; «Моя волна» — знак бесконечности.",
+  "pub_date": "2026-12-30T18:03:44Z",
+  "url": "https://github.com/zyrvane/Aurel/releases/download/mobile-v3.2.0/Aurel-Mobile-3.2.0.apk",
+  "sha256": "81faf79f39cdf108bf9ccbd5fecd542ad8825ab273fbf5da042bb25409ad8b3f",
   "size": 3429115,
-  "file": "Aurel-Mobile-3.1.1.apk",
-  "versionCode": 32,
+  "file": "Aurel-Mobile-3.2.0.apk",
+  "versionCode": 33,
   "minSdk": 24,
   "notes_i18n": {
-    "ru": "- Обновления снова приходят после смены адреса на GitHub (afenix950 → zyrvane).\n- Всё, что появилось в 3.1.0: новый облик и шрифт Noto Sans.",
-    "uz": "- GitHub manzili oʻzgargandan keyin (afenix950 → zyrvane) yangilanishlar yana keladi.\n- 3.1.0 dagi barcha yangiliklar: yangi koʻrinish va Noto Sans shrifti.",
-    "en": "- Updates arrive again after the GitHub address change (afenix950 → zyrvane).\n- Everything from 3.1.0: the new look and the Noto Sans font."
+    "ru": "- Папки деревом: вложенные папки открываются внутри. Песня из папки — играет только эта папка; «Слушать» в папке — она вместе с вложенными; «Слушать» во всех папках — вся музыка.\n- Программа запоминает не только раздел, но и открытую страницу — папку, альбом или артиста — и после перезапуска открывается там же.\n- Новый значок Яндекс Музыки — наушники, без жёлтого; «Моя волна» — знак бесконечности.",
+    "uz": "- Papkalar daraxt koʻrinishida: ichki papkalar ichida ochiladi. Papkadagi qoʻshiq — faqat shu papka ijro etiladi; papkadagi «Tinglash» — ichkilari bilan birga; barcha papkalardagi «Tinglash» — butun musiqa.\n- Dastur boʻlimni ham, ochiq sahifani ham — papka, albom yoki ijrochini — eslab qoladi va qayta ishga tushgach oʻsha yerda ochiladi.\n- Yandeks Musiqaning yangi belgisi — quloqchin, sariq rangsiz; «Mening toʻlqinim» — cheksizlik belgisi.",
+    "en": "- Folders as a tree: subfolders open inside. A song from a folder plays only that folder; Play in a folder plays it with its subfolders; Play in the list of all folders plays all your music.\n- The app remembers not only the section but the open page — folder, album or artist — and reopens there after a restart.\n- New Yandex Music icon — headphones, no yellow; My Wave uses an infinity sign."
   }
 }
