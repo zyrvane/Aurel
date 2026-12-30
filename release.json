@@ -1,0 +1,13 @@
+{
+  "platform": "auto",
+  "version": "3.3.0",
+  "versionCode": 34,
+  "minSdk": 24,
+  "file": "Aurel-Car-3.3.0.apk",
+  "notes": "**Oʻzbekcha**\n- Papkalar daraxt koʻrinishida: ichki papkalar ichida ochiladi. Papkadagi qoʻshiq — faqat shu papka ijro etiladi; papkadagi «Tinglash» — ichkilari bilan birga; barcha papkalardagi «Tinglash» — butun musiqa.\n- Dastur boʻlimni ham, ochiq sahifani ham — papka, albom yoki ijrochini — eslab qoladi va qayta ishga tushgach oʻsha yerda ochiladi.\n- Yandeks Musiqaning yangi belgisi — quloqchin, sariq rangsiz; «Mening toʻlqinim» — cheksizlik belgisi.\n\n**Русский**\n- Папки деревом: вложенные папки открываются внутри. Песня из папки — играет только эта папка; «Слушать» в папке — она вместе с вложенными; «Слушать» во всех папках — вся музыка.\n- Программа запоминает не только раздел, но и открытую страницу — папку, альбом или артиста — и после перезапуска открывается там же.\n- Новый значок Яндекс Музыки — наушники, без жёлтого; «Моя волна» — знак бесконечности.\n\n**English**\n- Folders as a tree: subfolders open inside. A song from a folder plays only that folder; Play in a folder plays it with its subfolders; Play in the list of all folders plays all your music.\n- The app remembers not only the section but the open page — folder, album or artist — and reopens there after a restart.\n- New Yandex Music icon — headphones, no yellow; My Wave uses an infinity sign.",
+  "notes_i18n": {
+    "ru": "- Папки деревом: вложенные папки открываются внутри. Песня из папки — играет только эта папка; «Слушать» в папке — она вместе с вложенными; «Слушать» во всех папках — вся музыка.\n- Программа запоминает не только раздел, но и открытую страницу — папку, альбом или артиста — и после перезапуска открывается там же.\n- Новый значок Яндекс Музыки — наушники, без жёлтого; «Моя волна» — знак бесконечности.",
+    "uz": "- Papkalar daraxt koʻrinishida: ichki papkalar ichida ochiladi. Papkadagi qoʻshiq — faqat shu papka ijro etiladi; papkadagi «Tinglash» — ichkilari bilan birga; barcha papkalardagi «Tinglash» — butun musiqa.\n- Dastur boʻlimni ham, ochiq sahifani ham — papka, albom yoki ijrochini — eslab qoladi va qayta ishga tushgach oʻsha yerda ochiladi.\n- Yandeks Musiqaning yangi belgisi — quloqchin, sariq rangsiz; «Mening toʻlqinim» — cheksizlik belgisi.",
+    "en": "- Folders as a tree: subfolders open inside. A song from a folder plays only that folder; Play in a folder plays it with its subfolders; Play in the list of all folders plays all your music.\n- The app remembers not only the section but the open page — folder, album or artist — and reopens there after a restart.\n- New Yandex Music icon — headphones, no yellow; My Wave uses an infinity sign."
+  }
+}
