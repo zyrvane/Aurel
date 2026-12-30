@@ -1,0 +1,13 @@
+{
+  "platform": "tv",
+  "version": "3.2.0",
+  "versionCode": 33,
+  "minSdk": 24,
+  "file": "Aurel-TV-3.2.0.apk",
+  "notes": "**Oʻzbekcha**\n- Yandeks Musiqaning yangi belgisi — quloqchin, sariq rangsiz; «Mening toʻlqinim» — cheksizlik belgisi.\n\n**Русский**\n- Новый значок Яндекс Музыки — наушники, без жёлтого; «Моя волна» — знак бесконечности.\n\n**English**\n- New Yandex Music icon — headphones, no yellow; My Wave uses an infinity sign.",
+  "notes_i18n": {
+    "ru": "- Новый значок Яндекс Музыки — наушники, без жёлтого; «Моя волна» — знак бесконечности.",
+    "uz": "- Yandeks Musiqaning yangi belgisi — quloqchin, sariq rangsiz; «Mening toʻlqinim» — cheksizlik belgisi.",
+    "en": "- New Yandex Music icon — headphones, no yellow; My Wave uses an infinity sign."
+  }
+}
