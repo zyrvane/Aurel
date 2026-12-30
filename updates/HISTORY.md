@@ -42,3 +42,4 @@
 - 2026-12-30 17:16 UTC · **auto** 3.2.0 · [auto-v3.2.0](https://github.com/zyrvane/Aurel/releases/tag/auto-v3.2.0)
 - 2026-12-30 18:03 UTC · **auto** 3.3.0 · [auto-v3.3.0](https://github.com/zyrvane/Aurel/releases/tag/auto-v3.3.0)
 - 2026-12-30 18:03 UTC · **mobile** 3.2.0 · [mobile-v3.2.0](https://github.com/zyrvane/Aurel/releases/tag/mobile-v3.2.0)
+- 2026-12-30 18:03 UTC · **tv** 3.2.0 · [tv-v3.2.0](https://github.com/zyrvane/Aurel/releases/tag/tv-v3.2.0)

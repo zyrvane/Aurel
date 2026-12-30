@@ -1,16 +1,16 @@
 {
-  "version": "3.1.1",
-  "notes": "- Обновления снова приходят после смены адреса на GitHub (afenix950 → zyrvane).\n- Всё, что появилось в 3.1.0: новый облик и шрифт Noto Sans.",
-  "pub_date": "2026-12-24T18:12:25Z",
-  "url": "https://github.com/afenix950/Aurel/releases/download/tv-v3.1.1/Aurel-TV-3.1.1.apk",
-  "sha256": "e875c440caebf63960672a42668f1d87dfe566311bf2a815e2ed2fbc03252826",
-  "size": 3225695,
-  "file": "Aurel-TV-3.1.1.apk",
-  "versionCode": 32,
+  "version": "3.2.0",
+  "notes": "- Новый значок Яндекс Музыки — наушники, без жёлтого; «Моя волна» — знак бесконечности.",
+  "pub_date": "2026-12-30T18:03:47Z",
+  "url": "https://github.com/zyrvane/Aurel/releases/download/tv-v3.2.0/Aurel-TV-3.2.0.apk",
+  "sha256": "d9dad264f3d5d245888d933d3f025e837b544ed68f675745a99171b2fc07b28a",
+  "size": 3225699,
+  "file": "Aurel-TV-3.2.0.apk",
+  "versionCode": 33,
   "minSdk": 24,
   "notes_i18n": {
-    "ru": "- Обновления снова приходят после смены адреса на GitHub (afenix950 → zyrvane).\n- Всё, что появилось в 3.1.0: новый облик и шрифт Noto Sans.",
-    "uz": "- GitHub manzili oʻzgargandan keyin (afenix950 → zyrvane) yangilanishlar yana keladi.\n- 3.1.0 dagi barcha yangiliklar: yangi koʻrinish va Noto Sans shrifti.",
-    "en": "- Updates arrive again after the GitHub address change (afenix950 → zyrvane).\n- Everything from 3.1.0: the new look and the Noto Sans font."
+    "ru": "- Новый значок Яндекс Музыки — наушники, без жёлтого; «Моя волна» — знак бесконечности.",
+    "uz": "- Yandeks Musiqaning yangi belgisi — quloqchin, sariq rangsiz; «Mening toʻlqinim» — cheksizlik belgisi.",
+    "en": "- New Yandex Music icon — headphones, no yellow; My Wave uses an infinity sign."
   }
 }
