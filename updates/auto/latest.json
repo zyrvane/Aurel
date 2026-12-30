@@ -1,16 +1,16 @@
 {
-  "version": "3.2.0",
-  "notes": "- Строгий облик магнитолы: интерфейс больше не раздут — на экране 1024×600 всё в обычном, а не полуторном размере.\n- Боковая панель из шести пунктов; «Песни», «Альбомы», «Артисты» и «Папки» объединены в «Медиатеку» с переключателем сверху.\n- Главная: одни часы (в панели), спокойная карточка «Сейчас играет», быстрые действия без обрезанного текста.\n- Умеренная кнопка «Играть», обычные кнопки «назад/вперёд», без теней и «пузырей» у обложек; «Мне нравится» и Яндекс — в стальном цвете вместо розового и жёлтого.",
-  "pub_date": "2026-12-30T17:16:45Z",
-  "url": "https://github.com/afenix950/Aurel/releases/download/auto-v3.2.0/Aurel-Car-3.2.0.apk",
-  "sha256": "64bf85eaa7a927ae28f2f39b4af22def37f1c3c9684a823131ff8d2507b74b62",
-  "size": 3429135,
-  "file": "Aurel-Car-3.2.0.apk",
-  "versionCode": 33,
+  "version": "3.3.0",
+  "notes": "- Папки деревом: вложенные папки открываются внутри. Песня из папки — играет только эта папка; «Слушать» в папке — она вместе с вложенными; «Слушать» во всех папках — вся музыка.\n- Программа запоминает не только раздел, но и открытую страницу — папку, альбом или артиста — и после перезапуска открывается там же.\n- Новый значок Яндекс Музыки — наушники, без жёлтого; «Моя волна» — знак бесконечности.",
+  "pub_date": "2026-12-30T18:03:41Z",
+  "url": "https://github.com/zyrvane/Aurel/releases/download/auto-v3.3.0/Aurel-Car-3.3.0.apk",
+  "sha256": "3f248713b0afb9fd7dea7645a9ce79b271b9fe5294bd8c2517a1eec5488d53a7",
+  "size": 3429131,
+  "file": "Aurel-Car-3.3.0.apk",
+  "versionCode": 34,
   "minSdk": 24,
   "notes_i18n": {
-    "ru": "- Строгий облик магнитолы: интерфейс больше не раздут — на экране 1024×600 всё в обычном, а не полуторном размере.\n- Боковая панель из шести пунктов; «Песни», «Альбомы», «Артисты» и «Папки» объединены в «Медиатеку» с переключателем сверху.\n- Главная: одни часы (в панели), спокойная карточка «Сейчас играет», быстрые действия без обрезанного текста.\n- Умеренная кнопка «Играть», обычные кнопки «назад/вперёд», без теней и «пузырей» у обложек; «Мне нравится» и Яндекс — в стальном цвете вместо розового и жёлтого.",
-    "uz": "- Magnitolaning jiddiy koʻrinishi: interfeys endi kattalashtirilmagan — 1024×600 ekranda hammasi oddiy oʻlchamda.\n- Yon panel olti banddan iborat; «Qoʻshiqlar», «Albomlar», «Ijrochilar» va «Papkalar» yuqorida almashtirgichli «Mediateka»ga birlashtirildi.\n- Bosh sahifa: bitta soat (panelda), sokin «Hozir ijro etilmoqda» kartasi, matni kesilmaydigan tezkor amallar.\n- Oʻrtacha «Ijro» tugmasi, oddiy «orqaga/oldinga» tugmalari, muqovalarda soya yoʻq; «Yoqdi» va Yandeks — pushti va sariq oʻrniga poʻlat rangda.",
-    "en": "- A serious head-unit look: the interface is no longer blown up — on a 1024×600 screen everything is at normal, not 1.5×, size.\n- Six-item sidebar; Songs, Albums, Artists and Folders are merged into Library with a switcher on top.\n- Home: a single clock (in the sidebar), a calm Now Playing card, quick actions without truncated text.\n- A moderate Play button, plain previous/next buttons, no shadows on covers; Like and Yandex use steel instead of pink and yellow."
+    "ru": "- Папки деревом: вложенные папки открываются внутри. Песня из папки — играет только эта папка; «Слушать» в папке — она вместе с вложенными; «Слушать» во всех папках — вся музыка.\n- Программа запоминает не только раздел, но и открытую страницу — папку, альбом или артиста — и после перезапуска открывается там же.\n- Новый значок Яндекс Музыки — наушники, без жёлтого; «Моя волна» — знак бесконечности.",
+    "uz": "- Papkalar daraxt koʻrinishida: ichki papkalar ichida ochiladi. Papkadagi qoʻshiq — faqat shu papka ijro etiladi; papkadagi «Tinglash» — ichkilari bilan birga; barcha papkalardagi «Tinglash» — butun musiqa.\n- Dastur boʻlimni ham, ochiq sahifani ham — papka, albom yoki ijrochini — eslab qoladi va qayta ishga tushgach oʻsha yerda ochiladi.\n- Yandeks Musiqaning yangi belgisi — quloqchin, sariq rangsiz; «Mening toʻlqinim» — cheksizlik belgisi.",
+    "en": "- Folders as a tree: subfolders open inside. A song from a folder plays only that folder; Play in a folder plays it with its subfolders; Play in the list of all folders plays all your music.\n- The app remembers not only the section but the open page — folder, album or artist — and reopens there after a restart.\n- New Yandex Music icon — headphones, no yellow; My Wave uses an infinity sign."
   }
 }
